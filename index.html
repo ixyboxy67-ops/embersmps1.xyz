@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Unsolved Software</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+
+<style>
+body {
+    margin: 0;
+    font-family: 'Inter', sans-serif;
+    background: linear-gradient(120deg, #f8e1e7, #e8f3ef);
+    overflow: hidden;
+}
+
+/* Navbar */
+nav {
+    display: flex;
+    justify-content: space-between;
+    padding: 20px 60px;
+    align-items: center;
+}
+
+nav h1 {
+    font-family: 'Playfair Display', serif;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+    gap: 25px;
+}
+
+nav a {
+    text-decoration: none;
+    color: #333;
+}
+
+/* Hero */
+.hero {
+    display: flex;
+    align-items: center;
+    height: 80vh;
+    padding: 0 80px;
+}
+
+.hero h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 70px;
+    margin: 0;
+}
+
+.hero h2 span {
+    color: #d36b8c;
+}
+
+.hero p {
+    max-width: 400px;
+    margin-top: 20px;
+    font-size: 18px;
+}
+
+/* Buttons */
+.buttons {
+    margin-top: 30px;
+}
+
+.btn {
+    padding: 12px 25px;
+    border-radius: 30px;
+    border: none;
+    margin-right: 15px;
+    cursor: pointer;
+}
+
+.primary {
+    background: #d36b8c;
+    color: white;
+}
+
+.secondary {
+    background: transparent;
+    border: 1px solid #aaa;
+}
+
+/* Floating petals */
+.petal {
+    position: absolute;
+    width: 10px;
+    height: 10px;
+    background: pink;
+    border-radius: 50%;
+    opacity: 0.7;
+    animation: float 10s infinite;
+}
+
+@keyframes float {
+    0% { transform: translateY(-10vh); }
+    100% { transform: translateY(100vh); }
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+    <h1>Unsolved Software</h1>
+    <ul>
+        <li><a href="#">Home</a></li>
+        <li><a href="#">Software</a></li>
+        <li><a href="#">About</a></li>
+        <li><a href="#">Contact</a></li>
+    </ul>
+</nav>
+
+<div class="hero">
+    <div>
+        <p style="color:#d36b8c;">✦ MINECRAFT CLIENTS!</p>
+        <h2>Unsolved <br><span>Externals</span></h2>
+        <p>Beautiful tools, crafted with care. Each piece of software is built with love and a touch of sakura magic.</p>
+
+        <div class="buttons">
+            <button class="btn primary">Browse Software</button>
+            <button class="btn secondary">About Me</button>
+        </div>
+    </div>
+</div>
+
+<!-- Petals -->
+<script>
+for (let i = 0; i < 20; i++) {
+    let petal = document.createElement("div");
+    petal.className = "petal";
+    petal.style.left = Math.random() * 100 + "vw";
+    petal.style.animationDuration = (5 + Math.random() * 5) + "s";
+    document.body.appendChild(petal);
+}
+</script>
+
+</body>
+</html>
